@@ -1,9 +1,9 @@
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:0F766E,100:06B6D4&height=230&section=header&text=Soumotirtha%20Das&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Applied%20AI%20%7C%20Machine%20Learning%20%7C%20Full-Stack%20Products&descAlignY=60&descSize=15"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:0F766E,100:06B6D4&height=230&section=header&text=Soumotirtha%20Das&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Applied%20AI%20%7C%20Machine%20Learning%20%7C%20Data%20Science&descAlignY=60&descSize=15"
   width="100%"
-  alt="Soumotirtha Das — Applied AI, Machine Learning, and Full-Stack Products"
+  alt="Soumotirtha Das — Applied AI, Machine Learning, and Data Science"
 />
 
 ### I build practical machine-learning products, from model workflows to deployed applications.
@@ -21,14 +21,14 @@
 
 ## About
 
-I’m **Soumotirtha Das**, an AI/ML-focused developer interested in turning data and models into useful, understandable software. My projects span predictive modeling, explainability, data analytics, and full-stack applications that connect machine learning with real user workflows.
+I’m **Soumotirtha Das**, an AI/ML-focused developer interested in turning data and models into useful, understandable products. My projects span predictive modeling, explainability, data analytics, and applied AI.
 
 I care about more than the prediction: I aim to make the inputs, outputs, limitations, and user experience clear.
 
 **Areas I work on**
 
 - Applied machine learning and classification
-- End-to-end AI/ML application development
+- Model development, evaluation, and inference
 - Model explainability and decision-support interfaces
 - Data analysis, visualization, and product-oriented reporting
 
@@ -84,13 +84,10 @@ I care about more than the prediction: I aim to make the inputs, outputs, limita
   <img src="https://img.shields.io/badge/XGBoost-EC6C00?style=flat-square&logo=xgboost&logoColor=white" alt="XGBoost" />
   <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square" alt="LightGBM" />
   <img src="https://img.shields.io/badge/SHAP-6A5ACD?style=flat-square&logoColor=white" alt="SHAP" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/imbalanced--learn-4C72B0?style=flat-square" alt="imbalanced-learn" />
+  <img src="https://img.shields.io/badge/Groq%20API-F55036?style=flat-square" alt="Groq API" />
 </p>
 
 ## How I approach ML products
